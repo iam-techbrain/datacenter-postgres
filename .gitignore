@@ -1,0 +1,5 @@
+.env
+.env.local
+pg_data/
+*.log
+.DS_Store
